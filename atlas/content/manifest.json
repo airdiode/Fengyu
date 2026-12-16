@@ -1,24 +1,24 @@
 {
   "version": "0.1.0",
-  "builtAt": "2026-11-26T16:35:50.151Z",
+  "builtAt": "2026-12-16T08:29:30.490Z",
   "counts": {
-    "event": 858,
-    "person": 1293,
+    "event": 943,
+    "person": 1315,
     "organization": 74,
     "place": 65,
-    "route": 72,
-    "front": 32,
+    "route": 75,
+    "front": 35,
     "territory": 26,
     "group": 43,
     "asset": 1,
-    "theme": 49,
+    "theme": 50,
     "technology": 17,
     "instrument": 6,
     "institution": 155,
     "practice": 9,
     "work": 34
   },
-  "total": 2734,
+  "total": 2848,
   "shards": [
     {
       "key": "asset/0s",
@@ -41,7 +41,7 @@
     {
       "key": "event/1840s",
       "entities": 35,
-      "bytes": 25357,
+      "bytes": 25538,
       "timeSpan": [
         1840,
         1849
@@ -68,7 +68,7 @@
     {
       "key": "event/1870s",
       "entities": 39,
-      "bytes": 38195,
+      "bytes": 38488,
       "timeSpan": [
         1870,
         1878
@@ -104,7 +104,7 @@
     {
       "key": "event/1910s",
       "entities": 94,
-      "bytes": 81262,
+      "bytes": 81485,
       "timeSpan": [
         1910,
         1919
@@ -112,8 +112,8 @@
     },
     {
       "key": "event/1920s",
-      "entities": 91,
-      "bytes": 88859,
+      "entities": 96,
+      "bytes": 94050,
       "timeSpan": [
         1920,
         1929
@@ -121,8 +121,8 @@
     },
     {
       "key": "event/1930s",
-      "entities": 163,
-      "bytes": 191976,
+      "entities": 190,
+      "bytes": 220084,
       "timeSpan": [
         1930,
         1939
@@ -130,8 +130,8 @@
     },
     {
       "key": "event/1940s",
-      "entities": 173,
-      "bytes": 189413,
+      "entities": 226,
+      "bytes": 233380,
       "timeSpan": [
         1940,
         1949
@@ -172,8 +172,8 @@
     },
     {
       "key": "front/1940s",
-      "entities": 14,
-      "bytes": 10405,
+      "entities": 17,
+      "bytes": 12505,
       "timeSpan": null
     },
     {
@@ -395,7 +395,7 @@
     {
       "key": "institution/1930s",
       "entities": 22,
-      "bytes": 21285,
+      "bytes": 21625,
       "timeSpan": [
         1930,
         1938
@@ -724,8 +724,8 @@
     },
     {
       "key": "person/1890s",
-      "entities": 161,
-      "bytes": 161310,
+      "entities": 166,
+      "bytes": 164370,
       "timeSpan": [
         1890,
         1899
@@ -733,8 +733,8 @@
     },
     {
       "key": "person/1900s",
-      "entities": 232,
-      "bytes": 150285,
+      "entities": 246,
+      "bytes": 158995,
       "timeSpan": [
         1900,
         1909
@@ -742,8 +742,8 @@
     },
     {
       "key": "person/1910s",
-      "entities": 202,
-      "bytes": 97626,
+      "entities": 205,
+      "bytes": 99377,
       "timeSpan": [
         1910,
         1919
@@ -976,8 +976,8 @@
     },
     {
       "key": "route/1930s",
-      "entities": 22,
-      "bytes": 30076,
+      "entities": 25,
+      "bytes": 33835,
       "timeSpan": [
         1934,
         1939
@@ -1264,11 +1264,11 @@
     },
     {
       "key": "theme/1920s",
-      "entities": 2,
-      "bytes": 14129,
+      "entities": 3,
+      "bytes": 21143,
       "timeSpan": [
         1920,
-        1921
+        1928
       ]
     },
     {
