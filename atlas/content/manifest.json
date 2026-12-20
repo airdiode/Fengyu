@@ -1,9 +1,9 @@
 {
   "version": "0.1.0",
-  "builtAt": "2026-12-16T08:29:30.490Z",
+  "builtAt": "2026-12-20T15:30:52.486Z",
   "counts": {
-    "event": 943,
-    "person": 1315,
+    "event": 954,
+    "person": 1323,
     "organization": 74,
     "place": 65,
     "route": 75,
@@ -18,7 +18,7 @@
     "practice": 9,
     "work": 34
   },
-  "total": 2848,
+  "total": 2867,
   "shards": [
     {
       "key": "asset/0s",
@@ -76,8 +76,8 @@
     },
     {
       "key": "event/1880s",
-      "entities": 42,
-      "bytes": 38096,
+      "entities": 43,
+      "bytes": 39029,
       "timeSpan": [
         1880,
         1889
@@ -86,7 +86,7 @@
     {
       "key": "event/1890s",
       "entities": 55,
-      "bytes": 46003,
+      "bytes": 46141,
       "timeSpan": [
         1890,
         1899
@@ -94,8 +94,8 @@
     },
     {
       "key": "event/1900s",
-      "entities": 87,
-      "bytes": 55839,
+      "entities": 95,
+      "bytes": 65390,
       "timeSpan": [
         1900,
         1909
@@ -103,8 +103,8 @@
     },
     {
       "key": "event/1910s",
-      "entities": 94,
-      "bytes": 81485,
+      "entities": 96,
+      "bytes": 83926,
       "timeSpan": [
         1910,
         1919
@@ -679,8 +679,8 @@
     },
     {
       "key": "person/1840s",
-      "entities": 89,
-      "bytes": 68516,
+      "entities": 90,
+      "bytes": 69240,
       "timeSpan": [
         1840,
         1849
@@ -697,8 +697,8 @@
     },
     {
       "key": "person/1860s",
-      "entities": 75,
-      "bytes": 81768,
+      "entities": 78,
+      "bytes": 83799,
       "timeSpan": [
         1860,
         1869
@@ -706,8 +706,8 @@
     },
     {
       "key": "person/1870s",
-      "entities": 107,
-      "bytes": 116166,
+      "entities": 110,
+      "bytes": 118446,
       "timeSpan": [
         1870,
         1879
@@ -715,8 +715,8 @@
     },
     {
       "key": "person/1880s",
-      "entities": 138,
-      "bytes": 151975,
+      "entities": 139,
+      "bytes": 152935,
       "timeSpan": [
         1880,
         1889
